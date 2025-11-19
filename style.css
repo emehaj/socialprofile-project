@@ -1,0 +1,78 @@
+:root {
+    --white: hsl(0, 0%, 100%);
+
+    --green: hsl(75, 94%, 57%);
+
+    --grey700: hsl(0, 0%, 20%);
+    --grey800: hsl(0, 0%, 12%);
+    --grey900: hsl(0, 0%, 8%);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    background-color: var(--grey900);
+    color: var(--white);
+}
+
+main {
+    width: 500px;
+    display: grid;
+    justify-items: center;
+    margin: 100px 20px;
+    padding: 30px;
+    background-color: var(--grey800);
+    border-radius: 15px;
+
+    & > img {
+        border-radius: 100%;
+        margin-bottom: 20px;
+    }
+
+    & > .location {
+        color: var(--green);
+        margin-top: 8px;
+    }
+
+    & > .about {
+        text-align: center;
+        margin: 35px 0px;
+    }
+
+    & > section {
+        width: 100%;
+        display: grid;
+        gap: 10px;
+
+        & > a {
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        & p {
+            background-color: var(--grey700);
+            padding: 20px 0;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        & p:hover {
+            background-color: var(--green);
+            color: var(--grey900);
+        }
+    }
+}
+
+@media screen and (max-width: 540px) {
+    main {
+        margin: 100px 0px;
+        width: 92.6%;
+    }
+}
